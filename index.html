@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#df8fa1" />
+  <title>A Tulip Garden Made for You</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=DM+Sans:wght@300;400;500&family=Playfair+Display:ital,wght@0,500;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="film-loader" aria-hidden="true"><span class="loader-line"></span><p>A morning made for you</p></div>
+  <div class="progress" aria-hidden="true"><span></span></div>
+  <button class="sound-toggle" aria-label="Toggle garden sounds" title="Garden sounds"><span>♪</span></button>
+
+  <header class="hero" id="welcome">
+    <div class="garden-film" aria-hidden="true"></div>
+    <div class="morning-haze" aria-hidden="true"></div>
+    <div class="window-frame" aria-hidden="true"><i></i><i></i></div>
+    <div class="curtain curtain-left" aria-hidden="true"></div>
+    <div class="curtain curtain-right" aria-hidden="true"></div>
+    <div class="bedroom-shadow" aria-hidden="true"></div>
+    <div class="hero-content">
+      <p class="wake-line">good morning, sleepyhead</p>
+      <p class="eyebrow">look what grew outside</p>
+      <h1>I heard you like tulips…<br><em>so I grew you a little garden.</em></h1>
+      <button class="primary enter">Step into the garden <span>→</span></button>
+    </div>
+    <div class="cinema-scroll"><span></span><p>scroll to walk outside</p></div>
+  </header>
+
+  <main>
+    <section class="garden-section" id="garden">
+      <div class="section-copy reveal">
+        <p class="eyebrow">tap to make them bloom</p>
+        <h2>Some feelings are better<br><em>picked like flowers.</em></h2>
+      </div>
+      <div class="garden" aria-label="Interactive tulip garden">
+        <div class="message-bubble" role="status"></div>
+      </div>
+      <p class="garden-hint">Each flower is holding something I wanted to tell you.</p>
+    </section>
+
+    <section class="grow-section" id="grow">
+      <div class="grow-copy reveal">
+        <p class="eyebrow">some things take time</p>
+        <h2>Let’s grow<br><em>our tulip.</em></h2>
+        <p>Press and hold the seed. Good things are worth waiting for.</p>
+      </div>
+      <div class="grow-stage reveal">
+        <div class="grow-flower" aria-hidden="true"><div class="grown-head"><i></i><i></i><i></i></div><div class="grown-stem"></div><i class="grown-leaf one"></i><i class="grown-leaf two"></i></div>
+        <button class="seed" aria-label="Press and hold to grow our tulip"><span></span></button>
+        <div class="hold-ring"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="45"/><circle class="ring-progress" cx="50" cy="50" r="45"/></svg></div>
+        <p class="growth-label">Press &amp; hold</p>
+      </div>
+    </section>
+
+    <section class="letter-section" id="letter">
+      <div class="letter reveal">
+        <p class="eyebrow">a note, just for you</p>
+        <h2>My favourite<br><em>kind of beautiful.</em></h2>
+        <p>Somehow, between all our conversations and all the little moments, you became someone I look forward to in every part of my day.</p>
+        <p>Thank you for being soft, silly, thoughtful, and entirely yourself. If I could give you a flower for every time you’ve made me smile, this garden would never end.</p>
+        <p class="signature">Always yours,<br><span>with all my heart ♡</span></p>
+      </div>
+    </section>
+
+  </main>
+
+  <div class="secret-modal" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="modal-card">
+      <button class="modal-close" aria-label="Close">×</button><span class="rare-mark">✦</span>
+      <p class="eyebrow">you found it</p>
+      <h2>You found the rarest flower in the garden…</h2>
+      <p>but it still isn’t as beautiful as you.</p>
+      <span class="mini-tulip">🌷</span>
+    </div>
+  </div>
+  <div class="toast" role="status">A flower saved for you 🌷</div>
+  <script src="script.js"></script>
+</body>
+</html>
