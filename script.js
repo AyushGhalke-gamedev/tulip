@@ -1,5 +1,14 @@
 const messages=["You make ordinary days feel special.","Your smile is my favourite notification.","Every tulip here represents a reason I adore you.","Even from far away, you make me feel close to home.","You are my favourite part of every day.","Somehow, you always make everything feel lighter."];
-addEventListener('load',()=>setTimeout(()=>document.querySelector('.film-loader').classList.add('done'),1850));
+const careCheck=document.querySelector('.care-check'),careCard=document.querySelector('.care-card');
+document.querySelectorAll('.care-answer').forEach(button=>button.addEventListener('click',()=>{
+  const isFine=button.dataset.answer==='yes';
+  careCard.querySelector('.care-reply h3').textContent=isFine?'I’m glad—but you still deserve roses.':'Then let these roses hold you for a moment.';
+  careCard.classList.add('giving');
+}));
+document.querySelector('.accept-roses').addEventListener('click',()=>{
+  careCheck.classList.add('closed');
+  setTimeout(()=>document.querySelector('.film-loader').classList.add('done'),1500);
+});
 const garden=document.querySelector('.garden');
 const livingCanvas=document.createElement('canvas');livingCanvas.className='living-garden';livingCanvas.setAttribute('aria-label','Living tulips moving in the wind. Click a flower to discover its message.');livingCanvas.tabIndex=0;garden.appendChild(livingCanvas);
 const ctx=livingCanvas.getContext('2d',{alpha:true,desynchronized:true}),tulipSprite=new Image();tulipSprite.src='assets/tulip-sprite-optimized.webp';let cw=0,ch=0,dpr=1,hovered=-1;

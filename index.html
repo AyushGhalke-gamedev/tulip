@@ -11,6 +11,25 @@
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
+  <div class="care-check" role="dialog" aria-modal="true" aria-labelledby="care-title">
+    <div class="care-card">
+      <p class="care-kicker">a little check-in for you</p>
+      <h2 id="care-title">Are you fine?</h2>
+      <p class="care-subtitle">You can tell me honestly.</p>
+      <div class="care-actions">
+        <button class="care-answer" data-answer="yes">Yes, I am</button>
+        <button class="care-answer soft" data-answer="no">Not really</button>
+      </div>
+      <div class="rose-gift" aria-hidden="true">
+        <div class="gift-glow"></div><div class="gift-hand">🫴</div><div class="gift-roses">🌹🌹🌹</div>
+      </div>
+      <div class="care-reply" aria-live="polite">
+        <h3></h3>
+        <p>These roses are for you—because you deserve something gentle today.</p>
+        <button class="accept-roses">Take the roses <span>♡</span></button>
+      </div>
+    </div>
+  </div>
   <div class="film-loader" aria-hidden="true"><span class="loader-line"></span><p>A morning made for you</p></div>
   <div class="progress" aria-hidden="true"><span></span></div>
   <button class="sound-toggle" aria-label="Toggle garden sounds" title="Garden sounds"><span>♪</span></button>
