@@ -1,10 +1,16 @@
 const messages=["You make ordinary days feel special.","Your smile is my favourite notification.","Every tulip here represents a reason I adore you.","Even from far away, you make me feel close to home.","You are my favourite part of every day.","Somehow, you always make everything feel lighter."];
-const careCheck=document.querySelector('.care-check'),careCard=document.querySelector('.care-card');
+const careCheck=document.querySelector('.care-check'),messagePop=document.querySelector('.message-pop');
+document.querySelector('.love-notification').addEventListener('click',()=>careCheck.classList.add('message-open'));
 document.querySelectorAll('.care-answer').forEach(button=>button.addEventListener('click',()=>{
-  const isFine=button.dataset.answer==='yes';
-  careCard.querySelector('.care-reply h3').textContent=isFine?'I’m glad—but you still deserve roses.':'Then let these roses hold you for a moment.';
-  careCard.classList.add('giving');
+  const isFine=button.dataset.answer==='yes',reply=messagePop.querySelector('.care-reply');
+  messagePop.querySelector('.care-actions').classList.add('answered');
+  reply.classList.add('typing-now');
+  setTimeout(()=>{
+    reply.querySelector('h3').textContent=isFine?'I’m glad you are.':'I’m right here with you.';
+    reply.classList.remove('typing-now');reply.classList.add('written');messagePop.classList.add('answered');
+  },1100);
 }));
+document.querySelector('.reveal-gift').addEventListener('click',()=>careCheck.classList.add('giving'));
 document.querySelector('.accept-roses').addEventListener('click',()=>{
   careCheck.classList.add('closed');
   setTimeout(()=>document.querySelector('.film-loader').classList.add('done'),1500);
