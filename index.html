@@ -11,23 +11,27 @@
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <div class="care-check" role="dialog" aria-modal="true" aria-labelledby="care-title">
-    <div class="care-card">
-      <p class="care-kicker">a little check-in for you</p>
+  <div class="care-check" aria-live="polite">
+    <button class="love-notification" aria-label="Open your message">
+      <span class="notification-icon">♥</span>
+      <span class="notification-copy"><strong>A little message for you</strong><small>now · tap to open</small></span>
+      <span class="notification-arrow">›</span>
+    </button>
+    <div class="message-pop" role="dialog" aria-modal="true" aria-labelledby="care-title">
+      <span class="message-heart">♡</span>
+      <p class="care-kicker">before anything else</p>
       <h2 id="care-title">Are you fine?</h2>
       <p class="care-subtitle">You can tell me honestly.</p>
       <div class="care-actions">
         <button class="care-answer" data-answer="yes">Yes, I am</button>
         <button class="care-answer soft" data-answer="no">Not really</button>
       </div>
-      <div class="rose-gift" aria-hidden="true">
-        <div class="gift-glow"></div><div class="gift-hand">🫴</div><div class="gift-roses">🌹🌹🌹</div>
-      </div>
-      <div class="care-reply" aria-live="polite">
-        <h3></h3>
-        <p>These roses are for you—because you deserve something gentle today.</p>
-        <button class="accept-roses">Take the roses <span>♡</span></button>
-      </div>
+      <div class="care-reply" aria-live="polite"><span class="typing"><i></i><i></i><i></i></span><h3></h3><p>But wait—I have something for you.</p></div>
+      <button class="reveal-gift">Show me <span>→</span></button>
+    </div>
+    <div class="rose-scene" aria-hidden="true">
+      <div class="gift-glow"></div><div class="gift-hand">🫴</div><div class="gift-roses">🌹🌹🌹</div>
+      <div class="rose-words"><p>These are for you.</p><span>Because you deserve something gentle today.</span><button class="accept-roses">Take the roses ♡</button></div>
     </div>
   </div>
   <div class="film-loader" aria-hidden="true"><span class="loader-line"></span><p>A morning made for you</p></div>
